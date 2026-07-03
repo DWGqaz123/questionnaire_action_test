@@ -1,0 +1,14 @@
+{
+  "name": "video-survey",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "pnpm --filter server dev",
+    "build": "pnpm --filter client build",
+    "start": "pnpm --filter server start",
+    "export": "pnpm --filter server export"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
